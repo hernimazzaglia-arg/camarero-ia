@@ -1,0 +1,6 @@
+{
+  "name": "Bar Ejemplo · Carta Digital",
+  "description": "Carta digital interactiva de mesa para Bar Ejemplo. Consulta ofertas del día, pide desde la mesa, conéctate al WiFi y disfruta de la carta en vídeo y foto con marco.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
